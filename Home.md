@@ -11,5 +11,5 @@ Welcome to the Angular-InvoiceGenerator wiki!
 A simple angular js application to take orders, calculate the bill and generate invoice.  
 This project covers the basic concepts of angular js. Hence can be used as a learning example.  
 UI supports touch inputs.   
-Can use as a boiler plate code.
+Can be used as a boiler plate code.
 
